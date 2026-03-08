@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": "2026-03-03T15:35:13.142474",
+    "action_type": "unknown",
+    "actor": "orchestrator",
+    "source": "EMAIL_Demo_001.md",
+    "target": "",
+    "approval_status": "auto",
+    "status": "processed"
+  },
+  {
+    "timestamp": "2026-03-03T15:35:13.159814",
+    "action_type": "unknown",
+    "actor": "orchestrator",
+    "source": "EMAIL_Demo_002.md",
+    "target": "",
+    "approval_status": "auto",
+    "status": "processed"
+  },
+  {
+    "timestamp": "2026-03-03T15:35:13.198430",
+    "action_type": "unknown",
+    "actor": "orchestrator",
+    "source": "EMAIL_Demo_003.md",
+    "target": "",
+    "approval_status": "auto",
+    "status": "processed"
+  },
+  {
+    "timestamp": "2026-03-03T15:35:13.233017",
+    "action_type": "unknown",
+    "actor": "orchestrator",
+    "source": "LINKEDIN_Test_001.md",
+    "target": "",
+    "approval_status": "auto",
+    "status": "processed"
+  },
+  {
+    "timestamp": "2026-03-03T15:35:13.245880",
+    "action_type": "unknown",
+    "actor": "orchestrator",
+    "source": "LinkedIn_Post_20260303_044835.md",
+    "target": "",
+    "approval_status": "approved",
+    "status": "executed"
+  }
+]

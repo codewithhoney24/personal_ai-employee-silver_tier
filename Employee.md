@@ -112,6 +112,8 @@ Estimated time: 20-30 hours
 All Bronze requirements plus:
 Two or more Watcher scripts (e.g., Gmail + Whatsapp + LinkedIn)
 Automatically Post on LinkedIn about business to generate sales
+Auto-comment on relevant posts by topic/keyword (LinkedIn Auto-Commenter)
+Reply to comments on your posts (LinkedIn Notification Handler)
 Qwen reasoning loop that creates Plan.md files
 One working MCP server for external action (e.g., sending emails)
 Human-in-the-loop approval workflow for sensitive actions

@@ -1,16 +1,53 @@
-# AI Employee - Bronze Tier Setup Guide
+# Personal AI Employee - Complete Setup Guide
 
-Complete setup instructions for the Personal AI Employee Bronze Tier foundation.
+Build an autonomous AI employee that manages your personal and business affairs 24/7.
 
-## What is Bronze Tier?
+## Tiers Overview
 
-Bronze Tier provides the foundational layer for your AI Employee:
-- Obsidian vault with proper folder structure
-- Dashboard.md for real-time status
-- Company_Handbook.md with rules of engagement
-- Business_Goals.md for tracking objectives
-- Filesystem Watcher - monitors for file drops
-- Orchestrator - processes action files
+| Tier | Features | Time | Status |
+|------|----------|------|--------|
+| **Bronze** | File System Watcher, Orchestrator, Dashboard | 8-12 hours | ✅ Complete |
+| **Silver** | Gmail + WhatsApp Watchers, Email MCP, LinkedIn Poster, HITL Workflow, Task Scheduler | 20-30 hours | ✅ Complete |
+| **Gold** | Odoo Integration, Multiple MCP Servers, CEO Briefing, Ralph Wiggum Loop | 40+ hours | 🔄 Coming Soon |
+| **Platinum** | Cloud Deployment, Vault Sync, 24/7 Operation | 60+ hours | 🔄 Coming Soon |
+
+---
+
+## Quick Start
+
+### Bronze Tier (Foundation)
+
+```bash
+# 1. Verify setup
+python scripts/test_bronze_tier.py AI_Employee_Vault
+
+# 2. Start orchestrator
+python scripts/orchestrator.py AI_Employee_Vault
+
+# 3. Drop a file in AI_Employee_Vault/Inbox/ to test
+```
+
+### Silver Tier (Full Automation)
+
+```bash
+# 1. Install dependencies
+pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib playwright
+playwright install chromium
+
+# 2. Verify installation
+python scripts/verify_silver_tier.py
+
+# 3. Set up Google Cloud (download credentials.json)
+# 4. First-time auth for Gmail and LinkedIn
+# 5. Set up Windows Task Scheduler
+# 6. Start all watchers
+```
+
+See [README_SILVER_TIER.md](README_SILVER_TIER.md) for complete Silver Tier documentation.
+
+---
+
+## Bronze Tier Documentation
 
 ## Prerequisites
 

@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "enabled": true,
+  
+  "topics": {
+    "primary": [
+      "AI automation",
+      "AI employees",
+      "business automation",
+      "workflow automation",
+      "digital transformation",
+      "artificial intelligence business",
+      "AI agents"
+    ],
+    "secondary": [
+      "productivity tools",
+      "process automation",
+      "no-code automation",
+      "business efficiency",
+      "smart systems",
+      "machine learning business",
+      "automation tools",
+      "digital workforce"
+    ]
+  },
+
+  "post_filters": {
+    "time_range_hours": 48,
+    "min_likes": 5,
+    "min_comments": 2,
+    "max_comments_to_make": 10,
+    "skip_if_author_is": ["competitor1", "competitor2"]
+  },
+
+  "comment_style": {
+    "type": "helpful_engaging",
+    "options": [
+      "helpful",
+      "engaging",
+      "supportive",
+      "educational"
+    ],
+    "length": "2-4 sentences",
+    "include_question": true,
+    "include_emoji": false,
+    "tone": "professional_friendly"
+  },
+
+  "auto_approve": {
+    "enabled": false,
+    "daily_limit": 15,
+    "require_human_review": true
+  },
+
+  "exclude_keywords": [
+    "hiring",
+    "job opening",
+    "sale",
+    "discount",
+    "promo code"
+  ]
+}

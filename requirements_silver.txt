@@ -1,0 +1,17 @@
+# Silver Tier Requirements
+# Install with: pip install -r requirements_silver.txt
+
+# Google API (for Gmail Watcher and Email MCP)
+google-api-python-client>=2.0.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# Browser Automation (for WhatsApp Watcher and LinkedIn Poster)
+playwright>=1.40.0
+
+# File System Watching (for Filesystem Watcher)
+watchdog>=3.0.0
+
+# Optional: For advanced features
+# python-dotenv>=1.0.0  # Environment variables
+# requests>=2.28.0      # HTTP requests

@@ -1,0 +1,417 @@
+2026-03-08 16:40:50,667 - WhatsAppWatcher - INFO - Loaded 8 processed IDs from cache
+2026-03-08 16:40:50,709 - WhatsAppWatcher - INFO - Monitoring keywords: ['60']
+2026-03-08 16:40:50,710 - WhatsAppWatcher - INFO - Starting WhatsAppWatcher
+2026-03-08 16:40:50,710 - WhatsAppWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-08 16:40:50,710 - WhatsAppWatcher - INFO - Check interval: 60s
+2026-03-08 16:41:10,106 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:42:26,339 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:43:38,648 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:44:40,859 - GmailWatcher - INFO - Loaded 8 processed IDs from cache
+2026-03-08 16:44:42,201 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-08 16:44:42,233 - GmailWatcher - INFO - Connected to Gmail API successfully
+2026-03-08 16:44:42,234 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-08 16:44:42,234 - GmailWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-08 16:44:42,234 - GmailWatcher - INFO - Check interval: 120s
+2026-03-08 16:44:44,041 - GmailWatcher - INFO - New email from: LinkedIn <messages-noreply@linkedin.com>
+2026-03-08 16:44:44,523 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:44:44,922 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:44:45,304 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:44:45,736 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:44:46,147 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:44:46,557 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:44:46,966 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:44:47,384 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:44:47,740 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:44:47,742 - GmailWatcher - INFO - Created action file: EMAIL_Digital,_add_DUA_KAMRAN_QURESHI_-_Frontend_Develop_20260308_164447.md
+2026-03-08 16:44:47,743 - GmailWatcher - INFO - Created action file: EMAIL_Digital,_add_DUA_KAMRAN_QURESHI_-_Frontend_Develop_20260308_164447.md
+2026-03-08 16:44:47,744 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,745 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,751 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,752 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,754 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,755 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,758 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,759 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,760 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,761 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,763 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,763 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,765 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,766 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,767 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,768 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,769 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:47,770 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164447.md
+2026-03-08 16:44:50,589 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:46:02,550 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:46:18,212 - GmailWatcher - INFO - Loaded 8 processed IDs from cache
+2026-03-08 16:46:18,263 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-08 16:46:18,267 - GmailWatcher - INFO - Connected to Gmail API successfully
+2026-03-08 16:46:18,268 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-08 16:46:18,268 - GmailWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-08 16:46:18,268 - GmailWatcher - INFO - Check interval: 120s
+2026-03-08 16:46:21,133 - GmailWatcher - INFO - New email from: LinkedIn <messages-noreply@linkedin.com>
+2026-03-08 16:46:21,538 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:46:22,059 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:46:22,429 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:46:22,819 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:46:23,233 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:46:23,654 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:46:24,042 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:46:24,456 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:46:24,793 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 16:46:24,796 - GmailWatcher - INFO - Created action file: EMAIL_Digital,_add_DUA_KAMRAN_QURESHI_-_Frontend_Develop_20260308_164624.md
+2026-03-08 16:46:24,796 - GmailWatcher - INFO - Created action file: EMAIL_Digital,_add_DUA_KAMRAN_QURESHI_-_Frontend_Develop_20260308_164624.md
+2026-03-08 16:46:24,798 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,799 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,801 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,801 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,803 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,804 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,805 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,806 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,807 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,808 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,809 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,810 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,811 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,812 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,813 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,814 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,816 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:46:24,818 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_164624.md
+2026-03-08 16:47:14,516 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:48:27,095 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:49:39,371 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:50:51,564 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:52:03,954 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:53:16,658 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:54:29,594 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:55:41,830 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:56:53,809 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:58:05,583 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 16:59:18,095 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:00:30,845 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:01:43,075 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:02:55,351 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:04:07,175 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:05:19,068 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:06:31,002 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:07:42,998 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:08:55,732 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:10:08,174 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:11:21,117 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:12:34,041 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:13:47,556 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:15:00,318 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:16:13,743 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:17:27,763 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:18:41,740 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:19:55,055 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:21:08,257 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:22:20,549 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:23:34,156 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:24:47,177 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:25:59,774 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:27:12,473 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:28:24,883 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:29:36,685 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:30:48,527 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:32:00,314 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:33:12,076 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:34:23,869 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:35:35,654 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:36:47,710 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:37:59,426 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:54:39,649 - GmailWatcher - ERROR - Error checking Gmail: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-08 17:54:51,063 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:56:04,244 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:56:17,707 - GmailWatcher - ERROR - Error checking Gmail: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-08 17:57:19,991 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:58:35,559 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 17:59:50,324 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:01:04,885 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:02:22,684 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:03:37,031 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:04:51,058 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:06:05,034 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:07:19,032 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:08:33,443 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:09:47,864 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:11:02,790 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:12:16,885 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:13:31,541 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:14:46,569 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:16:01,022 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:17:15,576 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:20:38,829 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:21:56,581 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:23:17,008 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:24:19,199 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 18:25:21,206 - GmailWatcher - ERROR - Error checking Gmail: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-08 18:25:21,379 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 18:25:46,724 - GmailWatcher - ERROR - Error checking Gmail: The read operation timed out
+2026-03-08 18:26:23,480 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 18:27:21,266 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 18:27:26,040 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 18:27:47,438 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 18:28:28,923 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 18:29:42,940 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:30:56,255 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:32:09,935 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:33:22,811 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:34:35,337 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:35:47,766 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:37:01,181 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:38:14,799 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:39:28,468 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:40:41,740 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:41:54,940 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:43:08,229 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:44:21,452 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:45:34,658 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:46:48,325 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:48:01,468 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:49:14,853 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:50:28,107 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:51:41,350 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:52:54,533 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:54:06,270 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:55:18,202 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:56:33,474 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:57:45,085 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 18:58:56,922 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:00:09,294 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:01:21,954 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:02:33,771 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:03:45,775 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:04:58,360 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:06:10,264 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:07:21,959 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:08:35,716 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:09:47,822 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:11:00,263 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:12:13,657 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:13:25,586 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:14:37,540 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:15:50,341 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:17:02,446 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:18:14,471 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:19:27,552 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:20:39,591 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:21:51,607 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:23:03,624 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:24:16,043 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:25:28,033 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:26:40,098 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:27:52,245 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:29:04,449 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:30:16,790 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:31:28,837 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:32:41,207 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:33:53,262 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:35:06,846 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:36:20,847 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:37:33,247 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:38:45,444 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:39:57,405 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:41:09,338 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:42:21,122 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:43:33,107 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:44:45,096 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:45:56,847 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:47:08,651 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:48:20,841 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:49:50,803 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:51:03,095 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:52:27,316 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:53:39,078 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:54:50,985 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:56:02,856 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:57:14,479 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:58:27,113 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 19:59:39,166 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:00:50,907 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:01:55,283 - GmailWatcher - INFO - New email from: Claude Team <no-reply@email.claude.com>
+2026-03-08 20:01:55,299 - GmailWatcher - INFO - Created action file: EMAIL_Claude_Developer_Platform_Three_features_to_explor_20260308_200155.md
+2026-03-08 20:01:55,301 - GmailWatcher - INFO - Created action file: EMAIL_Claude_Developer_Platform_Three_features_to_explor_20260308_200155.md
+2026-03-08 20:02:02,603 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:02:18,720 - GmailWatcher - INFO - New email from: Claude Team <no-reply@email.claude.com>
+2026-03-08 20:02:18,747 - GmailWatcher - INFO - Created action file: EMAIL_Claude_Developer_Platform_Three_features_to_explor_20260308_200218.md
+2026-03-08 20:02:18,749 - GmailWatcher - INFO - Created action file: EMAIL_Claude_Developer_Platform_Three_features_to_explor_20260308_200218.md
+2026-03-08 20:03:14,566 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:04:40,156 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:06:13,874 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:07:44,848 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:09:08,628 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:10:39,782 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:11:54,736 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:13:06,449 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:14:18,210 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:15:29,920 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:16:41,491 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:17:53,130 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:19:04,785 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:20:16,431 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:21:28,057 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:22:44,541 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:23:56,305 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:25:08,009 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:26:19,629 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:27:32,746 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:28:44,437 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:29:45,840 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:29:54,156 - GmailWatcher - ERROR - Error checking Gmail: The read operation timed out
+2026-03-08 20:30:40,940 - GmailWatcher - ERROR - Error checking Gmail: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-03-08 20:30:47,040 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:31:48,125 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:31:54,646 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 20:32:40,951 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 20:32:49,219 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:33:50,333 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:33:54,659 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 20:34:40,968 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 20:34:51,455 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:35:52,552 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:35:54,673 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 20:36:40,981 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 20:36:53,621 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:37:54,678 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 20:37:54,700 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:38:41,001 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 20:38:55,778 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:39:54,686 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-08 20:39:56,941 - WhatsAppWatcher - ERROR - Error on WhatsApp Web: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://web.whatsapp.com/
+Call log:
+  - navigating to "https://web.whatsapp.com/", waiting until "load"
+
+2026-03-08 20:41:08,690 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:42:20,374 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:43:32,501 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:44:44,502 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:45:57,968 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:47:12,151 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:48:26,166 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:49:39,239 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:50:53,476 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:52:06,890 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:53:19,179 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:54:31,198 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:55:44,039 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:56:56,239 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:58:08,112 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 20:59:19,866 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 21:00:31,786 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 21:00:33,959 - GmailWatcher - INFO - Loaded 8 processed IDs from cache
+2026-03-08 21:00:35,073 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-08 21:00:35,077 - GmailWatcher - INFO - Connected to Gmail API successfully
+2026-03-08 21:01:43,788 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 21:02:56,744 - WhatsAppWatcher - WARNING - Chat list not found - may need to scan QR code
+2026-03-08 21:03:37,484 - GmailWatcher - INFO - Loaded 8 processed IDs from cache
+2026-03-08 21:03:37,517 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-08 21:03:37,520 - GmailWatcher - INFO - Connected to Gmail API successfully
+2026-03-08 21:03:37,521 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-08 21:03:37,521 - GmailWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-08 21:03:37,521 - GmailWatcher - INFO - Check interval: 120s
+2026-03-08 21:03:39,186 - GmailWatcher - INFO - New email from: Claude Team <no-reply@email.claude.com>
+2026-03-08 21:03:39,677 - GmailWatcher - INFO - New email from: LinkedIn <messages-noreply@linkedin.com>
+2026-03-08 21:03:40,075 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 21:03:40,515 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 21:03:40,933 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 21:03:41,328 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 21:03:41,743 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 21:03:42,113 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 21:03:42,560 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 21:03:42,968 - GmailWatcher - INFO - New email from: LinkedIn <security-noreply@linkedin.com>
+2026-03-08 21:03:42,974 - GmailWatcher - INFO - Created action file: EMAIL_Claude_Developer_Platform_Three_features_to_explor_20260308_210342.md
+2026-03-08 21:03:42,976 - GmailWatcher - INFO - Created action file: EMAIL_Claude_Developer_Platform_Three_features_to_explor_20260308_210342.md
+2026-03-08 21:03:42,982 - GmailWatcher - INFO - Created action file: EMAIL_Digital,_add_DUA_KAMRAN_QURESHI_-_Frontend_Develop_20260308_210342.md
+2026-03-08 21:03:42,985 - GmailWatcher - INFO - Created action file: EMAIL_Digital,_add_DUA_KAMRAN_QURESHI_-_Frontend_Develop_20260308_210342.md
+2026-03-08 21:03:42,989 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:42,990 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:42,992 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:42,993 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:42,995 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:42,996 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:42,998 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:42,999 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:43,000 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:43,001 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210342.md
+2026-03-08 21:03:43,005 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210343.md
+2026-03-08 21:03:43,006 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210343.md
+2026-03-08 21:03:43,008 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210343.md
+2026-03-08 21:03:43,009 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210343.md
+2026-03-08 21:03:43,011 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210343.md
+2026-03-08 21:03:43,012 - GmailWatcher - INFO - Created action file: EMAIL_New_device_registration_for_Remember_me_20260308_210343.md
+2026-03-08 21:06:22,165 - GmailWatcher - INFO - Loaded 18 processed IDs from cache
+2026-03-08 21:06:22,180 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-08 21:06:22,183 - GmailWatcher - INFO - Connected to Gmail API successfully
+2026-03-08 21:06:22,183 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-08 21:06:22,184 - GmailWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-08 21:06:22,184 - GmailWatcher - INFO - Check interval: 120s
+2026-03-08 21:10:11,938 - GmailWatcher - INFO - Loaded 18 processed IDs from cache
+2026-03-08 21:10:11,957 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-08 21:10:11,961 - GmailWatcher - INFO - Connected to Gmail API successfully
+2026-03-08 21:10:11,961 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-08 21:10:11,962 - GmailWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-08 21:10:11,962 - GmailWatcher - INFO - Check interval: 120s
+2026-03-08 21:10:34,872 - GmailWatcher - INFO - Loaded 18 processed IDs from cache
+2026-03-08 21:10:34,887 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-08 21:10:34,889 - GmailWatcher - INFO - Connected to Gmail API successfully
+2026-03-08 21:10:34,890 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-08 21:10:34,890 - GmailWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-08 21:10:34,890 - GmailWatcher - INFO - Check interval: 120s
+2026-03-08 21:10:59,704 - GmailWatcher - INFO - Loaded 18 processed IDs from cache
+2026-03-08 21:10:59,733 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-08 21:10:59,739 - GmailWatcher - INFO - Connected to Gmail API successfully
+2026-03-08 21:10:59,740 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-08 21:10:59,741 - GmailWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-08 21:10:59,741 - GmailWatcher - INFO - Check interval: 120s

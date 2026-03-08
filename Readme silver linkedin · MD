@@ -1,0 +1,187 @@
+# 🤖 LinkedIn AI Employee — Silver Tier (Single Script)
+
+> **Ek script — sab kuch:** Watcher + Orchestrator + Post Generator + Comments + Notifications
+
+---
+
+## Features
+
+| Module | Kya karta hai |
+|---|---|
+| 🔔 **Notifications Watcher** | Mentions, reactions, connections, messages monitor karta hai |
+| 💬 **Comments Watcher** | Tumhari posts par aaye comments detect karta hai |
+| 🤖 **AI Reply Draft** | Anthropic API se professional reply automatically draft hoti hai |
+| ✅ **Human-in-the-Loop** | Koi bhi reply/post tab tak nahi jaati jab tak tum approve naho karte |
+| 📢 **Auto Post Generator** | Har Mon/Wed/Fri AI-generated business post draft karta hai |
+| 🗂️ **Obsidian Integration** | Sab kuch `/Needs_Action/`, `/Pending_Approval/` mein save hota hai |
+| 📊 **Audit Logging** | Har action JSON + LOG file mein record hota hai |
+| 🔁 **Built-in Orchestrator** | Cron-style scheduling, cycle management, error recovery |
+| 🛡️ **Rate Limiting** | Max 15 actions/hour (configurable) |
+| 🔵 **Dry-Run Mode** | Development mein koi actual action nahi hota |
+
+---
+
+## Quick Setup
+
+```bash
+# Step 1: Dependencies
+pip install playwright python-dotenv anthropic schedule
+
+# Step 2: Chromium browser
+playwright install chromium
+
+# Step 3: Environment variables
+cp .env.linkedin .env
+# .env mein apni values fill karo (email, password, API key)
+
+# Step 4: Run karo
+python linkedin_ai_employee.py
+```
+
+---
+
+## Vault Folder Structure
+
+```
+AI_Employee_Vault/
+│
+├── Needs_Action/           ← Qwen Code yahan se padhega
+│   ├── LI_NOTIF_COMMENT_20260307_090000.md
+│   ├── LI_NOTIF_CONNECTION_20260307_091500.md
+│   └── LI_COMMENT_JohnDoe_20260307_092000.md
+│
+├── Pending_Approval/       ← TUM yahan review karo
+│   ├── LI_REPLY_JohnDoe_20260307_092000.md   ← Reply draft
+│   └── LI_POST_AI_transforms_20260307.md      ← Post draft
+│
+├── Approved/               ← Yahan move karo to approve
+├── Rejected/               ← Yahan move karo to reject
+├── Done/                   ← Completed actions
+│
+├── Plans/                  ← Qwen Code ke liye action plans
+├── LinkedIn_Posts/         ← Post history
+│
+└── Logs/
+    ├── 2026-03-07.log      ← Human readable log
+    ├── 2026-03-07.json     ← Machine readable audit trail
+    └── li_state.json       ← Processed IDs (restart-safe)
+```
+
+---
+
+## Complete Workflow
+
+```
+┌─────────────────────────────────────────────────────────┐
+│              ORCHESTRATOR (every 3 min)                 │
+└────────────┬──────────────┬──────────────┬──────────────┘
+             │              │              │
+             ▼              ▼              ▼
+    ┌──────────────┐ ┌────────────┐ ┌──────────────────┐
+    │ Notifications│ │  Comments  │ │  Approved Files  │
+    │   Watcher    │ │  Watcher   │ │    Executor      │
+    └──────┬───────┘ └─────┬──────┘ └────────┬─────────┘
+           │               │                 │
+           ▼               ▼                 ▼
+    /Needs_Action/  /Needs_Action/    LinkedIn Reply Post
+                    /Pending_Approval/        OR
+                    (AI Draft inside)   LinkedIn Post Publish
+                           │
+                      [YOU REVIEW]
+                           │
+                    ┌──────┴──────┐
+                    ▼             ▼
+               /Approved/    /Rejected/
+                    │
+             Script execute
+                    │
+                /Done/
+```
+
+---
+
+## Scheduled Posting (Automatic)
+
+Script automatically **Mon/Wed/Fri at 9:00 AM** ek LinkedIn business post draft karega:
+
+1. AI ek engaging post likhega (Hook → Value → CTA format)
+2. `/Pending_Approval/LI_POST_*.md` mein save hoga
+3. Tum review karo, edit karo (optional), phir `/Approved/` mein move karo
+4. Script automatically LinkedIn par publish kar dega
+
+Topics automatically rotate karte hain:
+- "How AI is transforming small businesses"
+- "3 lessons I learned this month"
+- "Client success story"
+- "Behind the scenes..."
+- aur mazeed...
+
+---
+
+## Human-in-the-Loop (HITL) Flow
+
+### Reply Approve Karna:
+```
+1. /Pending_Approval/LI_REPLY_*.md kholо Obsidian mein
+2. AI draft review karo (edit karo agar zaroorat ho)
+3. File ko /Approved/ folder mein move karo
+4. Script automatically reply post kar dega
+```
+
+### Post Approve Karna:
+```
+1. /Pending_Approval/LI_POST_*.md kholо Obsidian mein
+2. Post text review/edit karo
+3. File ko /Approved/ folder mein move karo
+4. Script LinkedIn par publish kar dega
+```
+
+---
+
+## 24/7 Run karna (PM2)
+
+```bash
+# PM2 install karo
+npm install -g pm2
+
+# Script start karo (forever alive)
+pm2 start linkedin_ai_employee.py \
+    --interpreter python3 \
+    --name linkedin-ai-employee \
+    --restart-delay 5000
+
+# System restart par auto-start
+pm2 save
+pm2 startup
+
+# Logs dekhne ke liye
+pm2 logs linkedin-ai-employee
+```
+
+---
+
+## Security Checklist
+
+- [ ] `.env` file `.gitignore` mein add ki
+- [ ] `DRY_RUN=true` se start kiya (development)
+- [ ] `linkedin_session/` folder `.gitignore` mein
+- [ ] ANTHROPIC_API_KEY secure rakhi
+- [ ] Production mein `DRY_RUN=false` kiya (sirf jab ready ho)
+
+---
+
+## Silver Tier Compliance Checklist
+
+- [x] LinkedIn Watcher (notifications + comments)
+- [x] Auto Post on LinkedIn (business posts for sales)
+- [x] AI-powered reply drafts
+- [x] Human-in-the-Loop approval workflow
+- [x] Obsidian /Needs_Action/ integration
+- [x] Qwen Code ke liye Plan.md files
+- [x] Basic scheduling (cron-style via `schedule` lib)
+- [x] Audit logging (JSON + LOG)
+- [x] DRY_RUN safety mode
+- [x] Rate limiting
+- [x] Error recovery
+- [x] PM2 ready (process management)
+- [x] Single script (Watcher + Orchestrator combined)
