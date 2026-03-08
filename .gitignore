@@ -83,3 +83,10 @@ yarn-error.log
 # Approval/Rejection files (HITL workflow)
 APPROVE
 REJECT
+
+
+whatsapp_session/
+*.log
+*.db
+__pycache__/
+.env
