@@ -1,28 +1,21 @@
-# WhatsApp and Browser Sessions
+# Sessions & credentials
 whatsapp_session/
 linkedin_session/
 *.session
 session/
-
-# Logs and Debug Files
-*.log
-logs/
-*.debug
-
-# Database Files
-*.db
-*.sqlite
-*.sqlite3
-
-# Environment Variables and Credentials
 .env
 .env.local
 .env.*.local
 credentials.json
 token.json
-*.pem
-*.key
-*.crt
+
+# Logs & database
+*.log
+logs/
+*.debug
+*.db
+*.sqlite
+*.sqlite3
 
 # Python
 __pycache__/
@@ -31,27 +24,16 @@ __pycache__/
 *.so
 .Python
 build/
-develop-eggs/
 dist/
-downloads/
-eggs/
 .eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
 *.egg-info/
-.installed.cfg
-*.egg
 .pytest_cache/
 .coverage
 htmlcov/
 .tox/
 .nox/
 
-# IDE and Editors
+# IDEs & editor
 .idea/
 .vscode/
 *.swp
@@ -59,34 +41,16 @@ htmlcov/
 *~
 .DS_Store
 
-# Obsidian Vault (optional - exclude if contains sensitive data)
-# AI_Employee_Vault/
-
-# Temporary Files
+# Temp / other
 tmp/
 temp/
 *.tmp
 *.bak
-
-# Screenshots and Debug Images (optional)
-# debug_*.png
-# *.screenshot.png
-
-# Node.js (if using any MCP servers with npm)
 node_modules/
 npm-debug.log
 yarn-error.log
-
-# Playwright
 .playwright/
 
-# Approval/Rejection files (HITL workflow)
+# HITL workflow
 APPROVE
 REJECT
-
-
-whatsapp_session/
-*.log
-*.db
-__pycache__/
-.env
